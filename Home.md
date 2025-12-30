@@ -1,4 +1,4 @@
 Welcome to the testtest wiki!
 
-* [projects]
+* [Projects]
 * [information]
